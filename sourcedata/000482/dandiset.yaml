@@ -1,0 +1,48 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.4/context.json
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Bereshpolova, Yulia (2023) State-dependent processing in visual cortex (Version
+  draft) [Data set]. DANDI archive. https://doi.org/10.80507/dandi.123456/0.123456.1234
+contributor:
+- affiliation: []
+  email: yuliya.bereshpolova@uconn.edu
+  includeInCitation: true
+  name: Bereshpolova, Yulia
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+dateCreated: '2023-04-18T02:06:34.582548+00:00'
+datePublished: '2023-04-18T02:07:18.622986+00:00'
+description: Test upload. Extracellular recordings from rabbit visual cortex neurons.
+  Orientation testing with drifting grating stimuli. Hippocampal EEG for the state
+  scoring procedure.
+doi: 10.80507/dandi.123456/0.123456.1234
+id: DANDI:000482/draft
+identifier: DANDI:000482
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000482/versions/draft/assets/
+name: State-dependent processing in visual cortex
+publishedBy:
+  endDate: '2023-04-18T02:07:18.622986+00:00'
+  id: urn:uuid:db41a921-cec6-4e59-8db6-e7618afd557a
+  name: DANDI publish
+  schemaKey: PublishActivity
+  startDate: '2023-04-18T02:07:18.622986+00:00'
+  wasAssociatedWith:
+  - id: urn:uuid:e972251c-0e2c-430e-9706-7e939801c28d
+    identifier: RRID:SCR_017571
+    name: DANDI API
+    schemaKey: Software
+    version: 0.1.0
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.4
+url: https://dandiarchive.org/dandiset/000482/draft
+version: draft
